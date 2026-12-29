@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.38010.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WarmupApp", "WarmupApp\WarmupApp.csproj", "{A0927A6C-7A44-4529-B246-CF77A7AAD0E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathLib", "MathLib\MathLib.csproj", "{D8647FCA-E730-4BA5-B9DA-8C734E963593}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathLib.Tests", "MathLib.Tests\MathLib.Tests.csproj", "{66D2B24E-10C8-4B36-BDEC-0F67ACEC5B9D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0927A6C-7A44-4529-B246-CF77A7AAD0E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0927A6C-7A44-4529-B246-CF77A7AAD0E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0927A6C-7A44-4529-B246-CF77A7AAD0E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0927A6C-7A44-4529-B246-CF77A7AAD0E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8647FCA-E730-4BA5-B9DA-8C734E963593}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8647FCA-E730-4BA5-B9DA-8C734E963593}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8647FCA-E730-4BA5-B9DA-8C734E963593}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8647FCA-E730-4BA5-B9DA-8C734E963593}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66D2B24E-10C8-4B36-BDEC-0F67ACEC5B9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66D2B24E-10C8-4B36-BDEC-0F67ACEC5B9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66D2B24E-10C8-4B36-BDEC-0F67ACEC5B9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66D2B24E-10C8-4B36-BDEC-0F67ACEC5B9D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B820020-5BD9-40F0-9F1D-544479AD2F71}
+	EndGlobalSection
+EndGlobal
